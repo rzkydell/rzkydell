@@ -1,0 +1,165 @@
+{
+  "diperbarui": "2026-12-26T09:46:13.739Z",
+  "ringkasan": {
+    "tahun": 2026,
+    "jumlah30": 3652,
+    "tahunIni": 6909,
+    "proyekAktif30": 24
+  },
+  "proyek": [
+    {
+      "id": "privat-6",
+      "nama": {
+        "id": "Proyek privat KINRA",
+        "en": "Private KINRA project"
+      },
+      "singkat": {
+        "id": "Privat",
+        "en": "Private"
+      },
+      "jenis": "kinra",
+      "url": null,
+      "terakhir": "2026-12-26T00:02:33.000Z",
+      "jumlah30": 690
+    },
+    {
+      "id": "privat-5",
+      "nama": {
+        "id": "Proyek privat KINRA",
+        "en": "Private KINRA project"
+      },
+      "singkat": {
+        "id": "Privat",
+        "en": "Private"
+      },
+      "jenis": "kinra",
+      "url": null,
+      "terakhir": "2026-12-23T05:17:04.000Z",
+      "jumlah30": 578
+    },
+    {
+      "id": "eoffice",
+      "nama": {
+        "id": "E-Office",
+        "en": "E-Office"
+      },
+      "singkat": {
+        "id": "E-Office",
+        "en": "E-Office"
+      },
+      "jenis": "kinra",
+      "url": null,
+      "terakhir": "2026-12-25T20:12:20.000Z",
+      "jumlah30": 313
+    },
+    {
+      "id": "privat-10",
+      "nama": {
+        "id": "Proyek privat KINRA",
+        "en": "Private KINRA project"
+      },
+      "singkat": {
+        "id": "Privat",
+        "en": "Private"
+      },
+      "jenis": "kinra",
+      "url": null,
+      "terakhir": "2026-12-24T08:07:38.000Z",
+      "jumlah30": 309
+    },
+    {
+      "id": "commandcenter",
+      "nama": {
+        "id": "Command Center Direksi",
+        "en": "Executive Command Center"
+      },
+      "singkat": {
+        "id": "Command Center",
+        "en": "Command Center"
+      },
+      "jenis": "kinra",
+      "url": null,
+      "terakhir": "2026-12-24T22:28:58.000Z",
+      "jumlah30": 211
+    },
+    {
+      "id": "privat-12",
+      "nama": {
+        "id": "Proyek privat KINRA",
+        "en": "Private KINRA project"
+      },
+      "singkat": {
+        "id": "Privat",
+        "en": "Private"
+      },
+      "jenis": "kinra",
+      "url": null,
+      "terakhir": "2026-12-24T21:20:58.000Z",
+      "jumlah30": 190
+    },
+    {
+      "id": "privat-9",
+      "nama": {
+        "id": "Proyek privat KINRA",
+        "en": "Private KINRA project"
+      },
+      "singkat": {
+        "id": "Privat",
+        "en": "Private"
+      },
+      "jenis": "kinra",
+      "url": null,
+      "terakhir": "2026-12-24T22:06:52.000Z",
+      "jumlah30": 180
+    },
+    {
+      "id": "keuangan",
+      "nama": {
+        "id": "Dashboard Keuangan",
+        "en": "Finance Dashboard"
+      },
+      "singkat": {
+        "id": "Keuangan",
+        "en": "Finance"
+      },
+      "jenis": "kinra",
+      "url": null,
+      "terakhir": "2026-12-25T19:44:26.000Z",
+      "jumlah30": 179
+    },
+    {
+      "id": "iam",
+      "nama": {
+        "id": "IAM — Manajemen Identitas",
+        "en": "IAM — Identity Management"
+      },
+      "singkat": {
+        "id": "IAM",
+        "en": "IAM"
+      },
+      "jenis": "kinra",
+      "url": null,
+      "terakhir": "2026-12-25T17:14:56.000Z",
+      "jumlah30": 150
+    },
+    {
+      "id": "privat-11",
+      "nama": {
+        "id": "Proyek privat KINRA",
+        "en": "Private KINRA project"
+      },
+      "singkat": {
+        "id": "Privat",
+        "en": "Private"
+      },
+      "jenis": "kinra",
+      "url": null,
+      "terakhir": "2026-12-24T22:35:01.000Z",
+      "jumlah30": 124
+    }
+  ],
+  "lainnya": {
+    "jumlah": 30,
+    "jumlah30": 728
+  }
+}
